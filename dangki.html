@@ -1,0 +1,69 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Phiếu đăng ký CLB</title>
+    <style>
+        .phieu {
+            width: 600px;
+            margin: 30px auto;
+            padding: 20px 30px;
+            border: 2px solid black;
+            font-family: Times New Roman;
+        }
+
+        h1, h3 {
+            text-align: center;
+        }
+
+        input, select, textarea {
+            width: 100%;
+            margin-top: 5px;
+            margin-bottom: 15px;
+        }
+
+        .nut {
+            width: auto;
+        }
+    </style>
+</head>
+<body>
+
+<div class="phieu">
+    <h1>PHIẾU ĐĂNG KÝ THAM GIA CÂU LẠC BỘ</h1>
+    <h3>Trường THPT Nguyễn Đình Chiểu</h3>
+
+    <form>
+        Họ và tên:
+        <input type="text">
+
+        Lớp:
+        <input type="text">
+
+        Ngày sinh:
+        <input type="date">
+
+        Số điện thoại:
+        <input type="text">
+
+        Email:
+        <input type="email">
+
+        Lựa chọn CLB:
+        <select>
+            <option>Truyền thông</option>
+            <option>Thiện nguyện</option>
+            <option>Thể thao</option>
+        </select>
+
+        Lý do muốn tham gia:
+        <textarea rows="4"></textarea>
+
+        <input class="nut" type="submit" value="Đăng ký">
+        <input class="nut" type="reset" value="Nhập lại">
+    </form>
+</div>
+
+</body>
+</html>
